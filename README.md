@@ -1,14 +1,20 @@
 # 🐳 Seminários IV - DevOps com Docker
 
-Projeto desenvolvido durante a disciplina **Seminários IV** da **PUC Minas**, com foco na introdução às práticas de **DevOps**, conteinerização utilizando **Docker** e organização de ambientes para desenvolvimento de software.
+Projeto acadêmico desenvolvido durante a disciplina **Seminários IV** da **PUC Minas**, com foco na introdução às práticas de **DevOps**, containerização de aplicações utilizando **Docker** e organização de ambientes para desenvolvimento de software.
 
-Ao longo da disciplina foram realizados exemplos práticos envolvendo Docker, Docker Compose, Docker Hub e Dockerfiles, explorando desde conceitos básicos até a criação de ambientes para aplicações web e programas em C/C++.
+Ao longo da disciplina foram realizados estudos e atividades práticas envolvendo Docker, Docker Compose, Docker Hub e Dockerfiles, explorando desde os conceitos fundamentais até a criação e execução de aplicações em ambientes containerizados.
+
+---
+
+## 📖 Sobre o projeto
+
+Este repositório reúne os materiais, exemplos e exercícios desenvolvidos durante a disciplina, abordando conceitos fundamentais de DevOps e ferramentas amplamente utilizadas no desenvolvimento moderno de software.
 
 ---
 
 ## 🎯 Conteúdo desenvolvido
 
-Durante o projeto foram realizados estudos e práticas envolvendo:
+Durante a disciplina foram abordados temas como:
 
 - Docker
 - Docker Compose
@@ -30,14 +36,14 @@ Durante o desenvolvimento deste projeto foram praticados conceitos como:
 - Criação e gerenciamento de containers
 - Construção de imagens utilizando Dockerfiles
 - Utilização do Docker Compose
-- Publicação e utilização do Docker Hub
+- Publicação de imagens no Docker Hub
 - Organização de ambientes de desenvolvimento
 - Execução de aplicações em containers
-- Conceitos introdutórios de DevOps
+- Introdução aos princípios de DevOps
 
 ---
 
-## 🛠 Tecnologias
+## 🛠️ Tecnologias
 
 - Docker
 - Docker Compose
@@ -51,20 +57,31 @@ Durante o desenvolvimento deste projeto foram praticados conceitos como:
 
 ---
 
-## 👤 Autora
+## 🚀 Futuro do projeto
 
-Projeto desenvolvido por:
+Este projeto poderá ser expandido futuramente para aprofundar os estudos em DevOps e infraestrutura, incluindo:
 
-**Josiane Bueno**
-
-Graduanda em Ciência da Computação — PUC Minas
+- Integração Contínua e Entrega Contínua (CI/CD) utilizando GitHub Actions;
+- Containerização de novos projetos desenvolvidos ao longo da graduação;
+- Orquestração de aplicações utilizando Docker Compose;
+- Estudos introdutórios sobre Kubernetes;
+- Monitoramento de aplicações utilizando ferramentas como Prometheus e Grafana;
+- Implantação de aplicações em ambientes de nuvem.
 
 ---
 
-## 📃 Licença
+## 👩‍💻 Autora
 
-🄯 Creative Commons BY-NC 4.0
+Desenvolvido por **Josiane Bueno**
 
-- ✅ Pode utilizar, estudar, modificar e compartilhar.
-- ❌ Não pode utilizar para fins comerciais.
+Graduanda em Ciência da Computação — **PUC Minas**
+
+---
+
+## 📄 Licença
+
+Este projeto está licenciado sob a licença **Creative Commons BY-NC 4.0**.
+
+- ✅ Permitido utilizar, estudar, modificar e compartilhar.
+- ❌ Não permitido utilizar para fins comerciais.
 - 📝 Atribuição é apreciada.
