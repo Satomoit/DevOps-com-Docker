@@ -23,20 +23,6 @@ Durante o projeto foram realizados estudos e práticas envolvendo:
 
 ---
 
-## 📂 Estrutura do projeto
-
-O repositório está organizado conforme os conteúdos abordados durante a disciplina.
-
-```
-📁 APRESENTAÇÃO
-📁 DIA01
-📁 DIA02
-```
-
-Cada pasta contém materiais, apresentações e exemplos práticos utilizados durante as atividades.
-
----
-
 ## 📚 Aprendizados
 
 Durante o desenvolvimento deste projeto foram praticados conceitos como:
